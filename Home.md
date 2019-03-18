@@ -1,1 +1,1 @@
-Welcome to the EEG-seminar wiki!
+EEG seminar notes
